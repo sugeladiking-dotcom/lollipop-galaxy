@@ -4,7 +4,7 @@
 
 一幅用 Three.js 实时渲染的治愈系宇宙：星球都是棒棒糖，太阳是一颗焦糖漩涡，星环是拐杖糖，小行星带是一颗颗彩色糖球。
 
-**在线观看：** https://sugeladiking-dotcom.github.io/lollipop-galaxy/
+**在线观看：** https://lollipop.shanzhong.fun
 
 ## 画面里有什么
 
